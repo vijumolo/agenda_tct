@@ -1,0 +1,5 @@
+{
+  "name": "Event Timing Scheduler",
+  "description": "A responsive web application to manage a schedule of timing services for sporting events like cycling, MTB, and running. Users can add new events and view them on a monthly calendar, with confirmed events highlighted.",
+  "requestFramePermissions": []
+}
